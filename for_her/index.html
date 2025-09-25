@@ -1,0 +1,278 @@
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine’s Came Early for Jadyn 💝</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: radial-gradient(circle at top, #ff5f6d, #ffc371);
+      color: #fff;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-family: 'Sacramento', cursive;
+      font-size: 3.5rem;
+      margin: 0;
+      animation: pop 1.5s ease-in-out;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-top: 15px;
+      opacity: 0.95;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-family: 'Sacramento', cursive;
+      font-size: 2.8rem;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .note {
+      background: rgba(255, 255, 255, 0.25);
+      padding: 20px;
+      border-radius: 15px;
+      font-size: 1.2rem;
+      margin: 15px auto;
+      width: fit-content;
+      max-width: 80%;
+      transition: transform 0.3s;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+    }
+
+    .note:hover { transform: scale(1.05); }
+
+    img, video {
+      max-width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.4);
+    }
+
+    /* Proposal */
+    .proposal {
+      background: rgba(255,255,255,0.2);
+      padding: 40px;
+      border-radius: 20px;
+      margin-top: 30px;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px #fff; }
+      to { box-shadow: 0 0 30px #ff4081; }
+    }
+
+    .fun-btn {
+      background: #ff4081;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      color: white;
+      font-size: 1.1rem;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.3s, background 0.3s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .fun-btn:hover { transform: scale(1.1); background: #f50057; }
+
+    #sadReact {
+      margin-top: 20px;
+      font-size: 2rem;
+      display: none;
+      animation: pop 0.4s ease-in-out;
+    }
+
+    /* Petals */
+    .petal {
+      position: fixed;
+      top: -10%;
+      width: 20px;
+      height: 20px;
+      background: radial-gradient(circle, #ff3d6a, #c2185b);
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: fall linear infinite;
+      z-index: 500;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh) rotate(360deg); }
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Music button */
+    #musicToggle {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #ff4081;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 20px;
+      color: white;
+      cursor: pointer;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Floating Banner */
+    #floatingBanner {
+      position: fixed;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 64, 129, 0.95);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      animation: heartbeat 2s infinite;
+      z-index: 1000;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: translateX(-50%) scale(1); background: rgba(255,64,129,0.9); }
+      25% { transform: translateX(-50%) scale(1.05); background: rgba(255,0,100,1); }
+      50% { transform: translateX(-50%) scale(1); background: rgba(255,64,129,0.95); }
+      75% { transform: translateX(-50%) scale(1.07); background: rgba(255,20,147,1); }
+      100% { transform: translateX(-50%) scale(1); background: rgba(255,64,129,0.9); }
+    }
+
+    /* Funny captions */
+    .flex-caption {
+      font-size: 1.3rem;
+      margin: 10px 0 30px;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+      animation: wiggle 2s infinite;
+    }
+
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(1deg); }
+      75% { transform: rotate(-1deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="romantic-song.mp3" type="audio/mp3">
+  </audio>
+  <button id="musicToggle">🎶 Play Music</button>
+
+  <header>
+    <h1>Valentine’s Came Early… Just For You, Jadyn 💝</h1>
+    <p>Because waiting till February is impossible when I’m this in love with you 💖</p>
+  </header>
+
+  <section>
+    <h2>Love Notes 💌</h2>
+    <div class="note">The day I met you, I met my everything 💖</div>
+    <div class="note">You are so sexy 🔥, my heart skips when I see you 😍</div>
+    <div class="note">You’re my future wife 💍 — no debates!</div>
+    <div class="note">Cuter than teddy bears 🧸 and sweeter than chocolate 🍫</div>
+    <div class="note">Every thought I have is colored with you 🎨❤️</div>
+  </section>
+
+  <!-- FLEX SECTION -->
+  <section>
+    <h2>My Biggest Flex 😎</h2>
+    <p class="flex-caption">Look at my wife, Jadyn… I’m the luckiest man alive 💍🔥</p>
+    <img src="IMG_8144.jpg" alt="My sexy queen">
+    <video controls>
+      <source src="SPOILER_5A60702F-7287-4B9C-BC00-DD661DEFC765.mp4" type="video/mp4">
+    </video>
+    <video controls>
+      <source src="SPOILER_80A48C11-5F14-461C-8F30-C702E690691C.mp4" type="video/mp4">
+    </video>
+    <video controls>
+      <source src="SPOILER_C30B3C2D-F99C-40D8-8FBC-307E8C6ECAE4.mp4" type="video/mp4">
+    </video>
+    <p class="flex-caption">Sorry boys… I already won the jackpot 🎰💖</p>
+  </section>
+
+  <!-- Proposal -->
+  <section class="proposal">
+    <h2>💍 Jadyn... Will You Marry Me? 💍</h2>
+    <button class="fun-btn" onclick="acceptProposal()">Yes ❤️</button>
+    <button class="fun-btn" onclick="denyProposal()">No 😢</button>
+    <div id="sadReact">😢💔 Baby pleaseee… don’t say no…</div>
+  </section>
+
+  <!-- Floating Banner -->
+  <div id="floatingBanner">Every day with you feels like Valentine’s Day 💘</div>
+
+  <!-- Falling Petals & Scripts -->
+  <script>
+    // Petals generator
+    function createPetal() {
+      const petal = document.createElement("div");
+      petal.classList.add("petal");
+      petal.style.left = Math.random() * 100 + "vw";
+      petal.style.animationDuration = (Math.random() * 5 + 5) + "s";
+      document.body.appendChild(petal);
+      setTimeout(() => petal.remove(), 10000);
+    }
+    setInterval(createPetal, 300);
+
+    // Proposal logic
+    function acceptProposal() {
+      document.getElementById("sadReact").style.display = "none";
+      alert("Yesss!!! 💍❤️ You made me the happiest person alive!");
+    }
+    function denyProposal() {
+      document.getElementById("sadReact").style.display = "block";
+    }
+
+    // Music toggle
+    const music = document.getElementById("bgMusic");
+    const toggleBtn = document.getElementById("musicToggle");
+    toggleBtn.addEventListener("click", () => {
+      if (music.paused) {
+        music.play();
+        toggleBtn.innerText = "⏸ Pause Music";
+      } else {
+        music.pause();
+        toggleBtn.innerText = "🎶 Play Music";
+      }
+    });
+  </script>
+
+</body>
+</html>
+
